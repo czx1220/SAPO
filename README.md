@@ -29,7 +29,8 @@
 
 ## News
 
-- **[2026/12]** Initial public code package for our AAAI 2027 paper.
+- **[2026/12/03]** Code is now publicly available.
+- **[2026/12/01]** 🎉 Congratulations! **SAPO** has been accepted to **AAAI 2027**!
 - **[2026/10]** Paper released on arXiv.
 
 ## Method
