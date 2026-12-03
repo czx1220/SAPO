@@ -23,11 +23,11 @@ authors:
   - family-names: "Jiang"
     given-names: "Xinghao"
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "SAPO: Self-Supervised Attention Policy Optimization for Improving Temporal Video Grounding in Vision-Language Models"
-  year: 2026
-  journal: arXiv
-  doi: "10.48550/arXiv.2610.25923"
+  year: 2027
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  notes: "Accepted, to appear"
   url: "https://arxiv.org/abs/2610.25923"
   authors:
     - family-names: "Chen"

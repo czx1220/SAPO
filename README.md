@@ -140,17 +140,15 @@ SAPO/
 
 ## Citation
 
-If you use this code or build on this work, please cite the paper. The BibTeX below identifies the public arXiv version; the paper is accepted at **AAAI 2027**.
+If you use this code or build on this work, please cite our **AAAI 2027** paper. This is an accepted, forthcoming conference citation; volume, pages, and the proceedings DOI will be added when published. The linked arXiv version is available for reading.
 
 ```bibtex
-@misc{chen2026sapo,
+@inproceedings{chen2027sapo,
   title={SAPO: Self-Supervised Attention Policy Optimization for Improving Temporal Video Grounding in Vision-Language Models},
   author={Chen, Zixuan and Wang, Depeng and Chen, Wei and Xu, Ke and Guo, Ya and Zhu, Huijia and Sun, Tanfeng and Jiang, Xinghao},
-  year={2026},
-  eprint={2610.25923},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  doi={10.48550/arXiv.2610.25923},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2027},
+  note={Accepted, to appear},
   url={https://arxiv.org/abs/2610.25923}
 }
 ```
