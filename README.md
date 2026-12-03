@@ -20,6 +20,12 @@
 
 **SAPO** improves temporal video grounding using a model's own internal attention as supervision. Video-language models often encode better temporal locations in their attention than they express in generated timestamps. SAPO uses this **temporal generation gap** to guide Group Relative Policy Optimization (GRPO), with a ground-truth-free criterion for selecting high-value video-query pairs.
 
+<p align="center">
+  <a href="assets/figures/overview.pdf"><img src="assets/figures/overview.png" alt="SAPO overview" width="720"></a>
+</p>
+
+*Internal attention can localize events more accurately than generated timestamps. SAPO turns this temporal evidence into self-supervision.*
+
 ### Highlights
 
 - **Self-supervised temporal reward:** align generated intervals with an offline, frozen Temporal Attention Distribution (TAD).
@@ -34,6 +40,12 @@
 - **[2026/10]** Paper released on arXiv.
 
 ## Method
+
+<p align="center">
+  <a href="assets/figures/method.pdf"><img src="assets/figures/method.png" alt="SAPO method" width="100%"></a>
+</p>
+
+*SAPO selects informative video-query pairs and optimizes temporal grounding with attention-derived rewards, without ground-truth temporal boundaries during training.*
 
 1. **Extract:** compute temporal attention from the base model on training video-query pairs and apply attention-sink / position-prior correction.
 2. **Select:** use attention–prediction disagreement to identify informative training examples.
