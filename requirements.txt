@@ -1,0 +1,12 @@
+# Supporting packages only, not the full GPU training environment.
+# Install CUDA torch/torchvision, a compatible verl checkout + SGLang,
+# and vLLM separately. Exact original versions were not included in the archive.
+numpy
+pandas
+pyarrow
+pillow
+opencv-python
+matplotlib
+decord
+tensorboard
+qwen-vl-utils

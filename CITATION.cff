@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+type: software
+title: "SAPO: Self-Supervised Attention Policy Optimization for Improving Temporal Video Grounding in Vision-Language Models"
+license: Apache-2.0
+repository-code: "https://github.com/czx1220/SAPO"
+url: "https://arxiv.org/abs/2610.25923"
+authors:
+  - family-names: "Chen"
+    given-names: "Zixuan"
+  - family-names: "Wang"
+    given-names: "Depeng"
+  - family-names: "Chen"
+    given-names: "Wei"
+  - family-names: "Xu"
+    given-names: "Ke"
+  - family-names: "Guo"
+    given-names: "Ya"
+  - family-names: "Zhu"
+    given-names: "Huijia"
+  - family-names: "Sun"
+    given-names: "Tanfeng"
+  - family-names: "Jiang"
+    given-names: "Xinghao"
+preferred-citation:
+  type: article
+  title: "SAPO: Self-Supervised Attention Policy Optimization for Improving Temporal Video Grounding in Vision-Language Models"
+  year: 2026
+  journal: arXiv
+  doi: "10.48550/arXiv.2610.25923"
+  url: "https://arxiv.org/abs/2610.25923"
+  authors:
+    - family-names: "Chen"
+      given-names: "Zixuan"
+    - family-names: "Wang"
+      given-names: "Depeng"
+    - family-names: "Chen"
+      given-names: "Wei"
+    - family-names: "Xu"
+      given-names: "Ke"
+    - family-names: "Guo"
+      given-names: "Ya"
+    - family-names: "Zhu"
+      given-names: "Huijia"
+    - family-names: "Sun"
+      given-names: "Tanfeng"
+    - family-names: "Jiang"
+      given-names: "Xinghao"
